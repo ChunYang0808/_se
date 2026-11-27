@@ -16,10 +16,10 @@
 
 | 階段 | 學習內容 | 實作檔案 |
 | --- | --- | --- |
-| 01 | LLM API、Prompt 與 Token | [LLM API](01_LLM_API.ipynb) |
-| 02 | Conversation Memory、Sliding Window、System Prompt | [Memory](02_Memory.ipynb) |
-| 03 | Function Calling 與工具結果回傳 | [Tool Calling](03_Tool_Calling.ipynb) |
-| 04 | Agent Loop、多步驟任務及互動操作 | [Agent Loop](04_Agent_Loop.ipynb) |
+| 01 | LLM API、Prompt 與 Token | [LLM API]([01_LLM_API.ipynb](https://github.com/ChunYang0808/_se/blob/main/HW12/01_LLM_API.ipynb.ipynb)) |
+| 02 | Conversation Memory、Sliding Window、System Prompt | [Memory]([02_Memory.ipynb](https://github.com/ChunYang0808/_se/blob/main/HW12/02_Memory.ipynb.ipynb)) |
+| 03 | Function Calling 與工具結果回傳 | [Tool Calling]([03_Tool_Calling.ipynb](https://github.com/ChunYang0808/_se/blob/main/HW12/03_Tool_Calling.ipynb.ipynb)) |
+| 04 | Agent Loop、多步驟任務及互動操作 | [Agent Loop]([04_Agent_Loop.ipynb](https://github.com/ChunYang0808/_se/blob/main/HW12/04_Agent_Loop.ipynb.ipynb)) |
 
 ## 系統架構
 
