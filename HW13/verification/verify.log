@@ -1,0 +1,37 @@
+Verification time (Asia/Taipei): 2026-12-04 10:47:29
+Platform: Windows; PowerShell 7.6.9
+> lean --version
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Exit code: 0
+> lake --version
+Lake version 5.0.0-src+611c117 (Lean version 4.36.0)
+Exit code: 0
+> lake build
+info: minilib: materializing new dependency
+info: minilib: fetching revision '39d265da42973d435c6cb89d2f57a7241102cbc5' from https://github.com/ccc-lean/lean-minilib.git
+info: minilib: checking out revision '39d265da42973d435c6cb89d2f57a7241102cbc5'
+✔ [3/7] Built Minilib.Logic (843ms)
+ℹ [5/7] Built Week13 (823ms)
+info: Week13.lean:29:0: Minilib.imp_refl (p : Prop) : p → p
+info: Week13.lean:30:0: Minilib.and_comm {p q : Prop} : p ∧ q ↔ q ∧ p
+info: Week13.lean:31:0: Minilib.imp_trans {p q r : Prop} (h1 : p → q) (h2 : q → r) : p → r
+info: Week13.lean:33:0: 'Minilib.imp_refl' does not depend on any axioms
+info: Week13.lean:34:0: 'Minilib.and_comm' does not depend on any axioms
+info: Week13.lean:35:0: 'Minilib.imp_trans' does not depend on any axioms
+info: Week13.lean:36:0: 'Week13.imp_self' does not depend on any axioms
+info: Week13.lean:37:0: 'Week13.and_swap' does not depend on any axioms
+info: Week13.lean:38:0: 'Week13.imp_chain' does not depend on any axioms
+Build completed successfully (7 jobs).
+Exit code: 0
+> lake env lean Week13.lean
+Minilib.imp_refl (p : Prop) : p → p
+Minilib.and_comm {p q : Prop} : p ∧ q ↔ q ∧ p
+Minilib.imp_trans {p q r : Prop} (h1 : p → q) (h2 : q → r) : p → r
+'Minilib.imp_refl' does not depend on any axioms
+'Minilib.and_comm' does not depend on any axioms
+'Minilib.imp_trans' does not depend on any axioms
+'Week13.imp_self' does not depend on any axioms
+'Week13.and_swap' does not depend on any axioms
+'Week13.imp_chain' does not depend on any axioms
+Exit code: 0
+PASS: all recorded commands returned exit code 0.

@@ -1,0 +1,11 @@
+name = "week13"
+version = "0.1.0"
+defaultTargets = ["Week13"]
+
+[[require]]
+name = "minilib"
+git = "https://github.com/ccc-lean/lean-minilib.git"
+rev = "39d265da42973d435c6cb89d2f57a7241102cbc5"
+
+[[lean_lib]]
+name = "Week13"
